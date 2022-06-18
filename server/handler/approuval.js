@@ -17,13 +17,11 @@ router.post('/:id_admin/productsorders',(req,res)=>{
     db.query(setpret,(err,results)=>{
         if(!err){
             console.log(results);
-            // console.log(product+' '+id_user);
             res.send(results);
             res.end();
         }
         else{
             console.log(err);
-            // console.log('jad babak athali');
             console.log(id_product);
             res.send(err);
             res.end();
@@ -34,13 +32,11 @@ router.post('/:id_admin/productsorders',(req,res)=>{
         db.query(setpret,(err,results)=>{
             if(!err){
                 console.log(results);
-                // console.log(product+' '+id_user);
                 res.send(results);
                 res.end();
             }
             else{
                 console.log(err);
-                // console.log('jad babak athali');
                 console.log(id_user);
                 res.send(err);
                 res.end();
